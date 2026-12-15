@@ -1,0 +1,16 @@
+{
+  "threshold": 0.9925575256347656,
+  "rule": "status == ok AND confidence >= threshold",
+  "minimum_accepted": 101,
+  "hc_val_n": 106,
+  "hc_val_accepted": 101,
+  "nonhead_val_n": 5509,
+  "nonhead_val_rejected": 5218,
+  "objective": "maximize non-head rejection, then HC18 acceptance, then cutoff",
+  "checkpoint_sha256": "b5ef2c6d6aa5e86e4ed8fd0d2d01708d5515b13029ea101714356713eff80b5f",
+  "part_a_sha256": "f8de1f47c94883522353097d078981d9c040bdb74af15a54af41133550fc89a3",
+  "hc_validation_sha256": "ff032b3733f4b79e64e003f479e3fe38158b3f51ca9e032f758e9d6c9a41155f",
+  "planes_validation_sha256": "99cb269e71801a7fe8dde910ea7bbadc2deb00b84b1f50295dca33f4a7052955",
+  "split_sha256": "adcc77da764d41f82a69df2bf529062e352fcc094f37c63cac88ca1549c8761c",
+  "locked_utc": "2026-12-15T17:50:01.277030+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "locked_utc": "2026-12-15T17:20:57.229264+00:00",
+  "model": "YOLO26s-seg",
+  "task": "seg",
+  "epoch": 200,
+  "weights": "runs/baseline200/seg/weights/last.pt",
+  "criteria": [
+    "most valid predictions",
+    "lowest HC MAE",
+    "lowest HC P95 absolute error",
+    "lowest median CPU latency"
+  ],
+  "reason": "Both measured 106/106 validation images. Segmentation had the lower HC MAE; no further tiebreaker was needed.",
+  "validation_HC_mm": {
+    "seg": {
+      "measure": "HC",
+      "valid": 106,
+      "total": 106,
+      "MAE": 1.7663902746629898,
+      "bias": -0.2498722879485717,
+      "P95": 4.6113393744885585,
+      "cpu_median_ms": 197.19615500071086
+    },
+    "obb": {
+      "measure": "HC",
+      "valid": 106,
+      "total": 106,
+      "MAE": 1.8649088923271104,
+      "bias": -0.4669093189951073,
+      "P95": 4.8088337198224025,
+      "cpu_median_ms": 147.723550995579
+    }
+  },
+  "size": 1056,
+  "padding_px": 128,
+  "threshold": 0.01,
+  "device": 0,
+  "batch": 1,
+  "decode": "Highest score, largest external contour of native-resolution filled mask, OpenCV fitEllipse, subtract border from center, Ramanujan II and full short/long diameters scaled by per-image mm/px.",
+  "versions": {
+    "torch": "2.15.0+cu132",
+    "ultralytics": "8.4.239",
+    "opencv": "5.1.0"
+  },
+  "sha256": {
+    "runs/baseline200/seg/weights/last.pt": "b5ef2c6d6aa5e86e4ed8fd0d2d01708d5515b13029ea101714356713eff80b5f",
+    "prepared/manifest.csv": "2a0491ab589084988f15bd25e6eaaf84c310959e5fd1571381a71ca4d4bebfe2",
+    "runs/baseline200/validation_metrics.csv": "c0e41b7ea80af8f7fd3672b8352611b962371eeca48988d1aefad1094967cabb",
+    "runs/baseline200/seg/training.json": "bf362053b2269cab51e97bb5d986e22aeb83f58ab5aa4ceddec4a024d3b7277b",
+    "runs/baseline200/seg/results.csv": "de46022e04b9f1cb7490d86a2db2db8d2c81c1774efe3878bd194afac33d578b",
+    "evaluate.py": "7696980ecb1ea0504178434d53e0f4db89b603f605098eeff5a75c18af18116d",
+    "hc18.py": "483e672fd09f43401b5e2ed6b7ed0715797c2ae5c08806201c22686dd0186724",
+    "HC18/test_set_pixel_size.csv": "215970c7334fcb3794c88d39cbe33fe334f4323cbce8cddeeda04aa5c0faf227",
+    "HC18/training_set_pixel_size_and_HC.csv": "1c08fa81c374c5f9509f3aa6a6568e4dc6cc5434ff82d0df731db7e4f25816b3"
+  }
+}
